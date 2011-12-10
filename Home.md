@@ -1,0 +1,1 @@
+Welcome to the reddit-i18n wiki!
