@@ -18,6 +18,6 @@ Edit the file adding or modifying strings (see syntax below) where msgid is the 
 
 Once you are done, click the "Commit Changes" button (bottom right)
 
-Next and final step is to send a pull request. Simply click the Pull Request button, add a title (eg. Updates to French translation) and add a comment if you want. Finally, click the green "Send Pull Request" button (bottom right) and you are done.
+Next and final step is to send a pull request. Simply click the Pull Request button, add a title (eg. Updates to French translation) and add a comment if you want. Finally, click the green "Send Pull Request" button (bottom right). Finally, [post to /r/i18n](http://www.reddit.com/r/i18n/submit) that you've got a translation ready for review.
 
 That's it! If you have any questions please ask [on the i18n subreddit](http://www.reddit.com/i18n)
