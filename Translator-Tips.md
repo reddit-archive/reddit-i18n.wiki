@@ -25,6 +25,7 @@ For example: ```msgid "comment {verb}"``` and ```msgid "comment {toolbar}"``` si
 ## Python String Formatting
 
 msgid strings will frequently contain python formatting code. Generally, they look like one of the following:
+
 * ```%s```
 * ```%d```
 * ```%(some_label)s```
