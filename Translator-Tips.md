@@ -15,6 +15,13 @@ msgstr ""
 
 > Long-term (as time permits), these "non-translations" will be removed the PO template file. If you're familiar with python and/or mako and feeling adventurous, submit a pull request on [open source reddit code](http://github.com/reddit/reddit) removing some of these "non-translations".
 
+## Translator Notes
+
+Some msgids have "notes" in \{brackets\} - these are meant to provide context when a word is used (in English) in two different forms. The bracketed text should be removed from the translation.
+
+For example: ```msgid "comment {verb}"``` and ```msgid "comment {toolbar}"``` simply are meant to allow for providing different translations for "comment" as an action verb and "comment" as a noun/toolbar description. The translated, *English* string removes them: ```msgstr "comment"```.
+
+
 ## Python String Formatting
 
 msgid strings will frequently contain python formatting code. Generally, they look like one of the following:
