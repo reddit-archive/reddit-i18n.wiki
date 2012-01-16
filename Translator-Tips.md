@@ -21,6 +21,7 @@ Some msgids have "notes" in \{brackets\} - these are meant to provide context wh
 
 For example: ```msgid "comment {verb}"``` and ```msgid "comment {toolbar}"``` simply are meant to allow for providing different translations for "comment" as an action verb and "comment" as a noun/toolbar description. The translated, *English* string removes them: ```msgstr "comment"```.
 
+> EXCEPTION: Strings from searchform.html, and anywhere else the bracketed portion is NOT at the END of the string.
 
 ## Python String Formatting
 
