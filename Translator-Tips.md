@@ -1,4 +1,6 @@
-# Python String Formatting
+# Translator Tips
+
+## Python String Formatting
 
 msgid strings will frequently contain python formatting code. Generally, they look like one of the following:
 * ```%s```
@@ -35,7 +37,7 @@ msgid "My %(animal)s ate %(number)s apples"
 msgstr "lorem epsum (number)s foo bar biz bang %animal)s dim dang durn"
 ```
 
-# Markdown
+## Markdown
 
 Some strings contain markdown, linking to other portions of the site. The link title can be changed, as needed, but the **destination should not be translated or modified**
 
