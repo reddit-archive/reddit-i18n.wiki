@@ -1,5 +1,20 @@
 # Translator Tips
 
+## Fallback Strings
+
+Not all strings require a translation! Translations for dialects (e.g., Argentinian Spanish, [es-ar]) automatically "fall back" to the non-dialect version ("standard" Spanish, [es]), if there is one. Of course, the whole point of a dialect is to allow for creating a more precise translation, so translate away!
+
+> Note: All translations will fall back to the English [en] "translation" if neither the dialect nor non-dialect translation exist.
+
+Some strings don't actually need a translation! Acronyms, links, etc., may be marked for translation, but look just fine in alternate languages (some have even been incorrectly marked for translation). For example, you can safely leave the following untranslated:
+
+```
+msgid "&ndash;"
+msgstr ""
+```
+
+> Long-term (as time permits), these "non-translations" will be removed the PO template file. If you're familiar with python and/or mako and feeling adventurous, submit a pull request on [open source reddit code](http://github.com/reddit/reddit) removing some of these "non-translations".
+
 ## Python String Formatting
 
 msgid strings will frequently contain python formatting code. Generally, they look like one of the following:
