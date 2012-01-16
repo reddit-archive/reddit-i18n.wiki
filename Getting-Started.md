@@ -16,6 +16,8 @@ Edit the file adding or modifying strings (see syntax below) where msgid is the 
     msgid "your email has been updated" <-- English string
     msgstr "votre email a été modifié" <-- Translated string
 
+> %(whats_this)s? Take a moment to review these [Translator Tips](wiki/Translator-Tips)
+
 Once you are done, click the "Commit Changes" button (bottom right)
 
 Next and final step is to send a pull request. Simply click the Pull Request button, add a title (eg. Updates to French translation) and add a comment if you want. Finally, click the green "Send Pull Request" button (bottom right). Finally, [post to /r/i18n](http://www.reddit.com/r/i18n/submit) that you've got a translation ready for review.
