@@ -16,7 +16,7 @@ Edit the file adding or modifying strings (see syntax below) where msgid is the 
     msgid "your email has been updated" <-- English string
     msgstr "votre email a été modifié" <-- Translated string
 
-> %(whats_this)s? Take a moment to review these [Translator Tips](wiki/Translator-Tips)
+> %(whats_this)s? Take a moment to review these [Translator Tips](/Translator-Tips)
 
 Once you are done, click the "Commit Changes" button (bottom right)
 
