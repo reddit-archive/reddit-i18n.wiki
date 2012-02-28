@@ -1,25 +1,7 @@
-This guide will show how to make changes using Github in order to translate strings for Reddit.
+This guide will show how to make changes using transifex.net in order to translate strings for reddit.
 
-Signup for a free account on GitHub.
+Signup for a free account on http://transifex.net. Visit the [reddit project page](https://www.transifex.net/projects/p/reddit/). Request to join the team for the language you're looking to work with. If it doesn't exist, you can request that one be created.
 
-First, you'll need to fork Reddit language repository. You can either setup a local repo or make changes using the web interface. Since you're probably only gonna change one or a few files I'm going to use the web interface for this guide. Go to the Reddit i18n repo and click the fork button. You now have access to the code in your account via your repositories page (https://github.com/YourUsername/repositories) to make your changes.
-
-Browse to reddit_i18n/ and find the language you're going to translate.
-
-Open the LC_MESSAGES/ folder and click on the r2.po file. You should now see the content of the file which contains all strings used on reddit.
-
-Click the "Edit this File" button (Top right section above the code)
-
-Edit the file adding or modifying strings (see syntax below) where msgid is the english string and msgstr the translated string.
-
-    #: r2/controllers/api.py:598
-    msgid "your email has been updated" <-- English string
-    msgstr "votre email a été modifié" <-- Translated string
-
-> %(whats_this)s? Take a moment to review these [Translator Tips](Translator-Tips)
-
-Once you are done, click the "Commit Changes" button (bottom right)
-
-Next and final step is to send a pull request. Simply click the Pull Request button, add a title (eg. Updates to French translation) and add a comment if you want. Finally, click the green "Send Pull Request" button (bottom right). Finally, [post to /r/i18n](http://www.reddit.com/r/i18n/submit) that you've got a translation ready for review.
+Once you've been added to the team, your transifex dashboard should guide you straight to that language team. Jump right in, look at the untranslated strings, and start submitting translations. For more info, see the [transifex help page](http://help.transifex.net/intro/translating.html#translating)
 
 That's it! If you have any questions please ask [on the i18n subreddit](http://www.reddit.com/i18n)
